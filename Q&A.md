@@ -25,3 +25,11 @@ A: we will
 ## Can we discuss my specific role?
 A: we will start with 4 groups of interests and you can decide where you want to contribute. If you think you can be beneficiary in some other way, please let me or the team know.
 
+## What are we doing technically? What needs to be completed?
+To build the CTM there are three basic **building blocks** (proposed teams):
+1. App: the user interface; this may take the form of a flutter application
+2. Data extraction: reading data via NFC and preparing it for further use; this contains the interface to the hardware and the interpretation of the raw data to retrieve usable temperature data
+3. Infection risk estimation: an algorithm which uses the temperature data to assess influenza infection probability
+Additionally there is a supplemental direction that can be explored
+4. CGM reprogramming: it may be possible to deploy custom code on the CGM, this could be used to decouple the temperature measurement from the primary function of monitoring the blood glucose level; this would allow to reuse expired devices and also widen the possible user base to non-diabetics.
+
